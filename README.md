@@ -8,3 +8,9 @@ Su pilar central es la Glypta, una manifestación mágica y vital ligada tanto a
 # Propósito
 
 El propósito del proyecto es definir la organización estructural, criterios técnicos y directrices en torno al desarrollo e implementación del videojuego Glypta, previniendo la desorganización en la base de código y desarrollo. Por otro lado; el repositorio se enfoca en definir de manera directa la arquitectura de software e infraestructura del proyecto.
+
+# Herramientas
+
+Git / GitHub y Unity Version Control (Plastic SCM): Se utilizan principalmente para el control de activos (Assets) y trabajo colaborativo mediante ramas. Su propósito es permitir que distintos miembros del equipo trabajen de forma paralela evitando conflictos al editar escenas o archivos binarios de Unity de manera simultánea.
+
+Google Drive: Se integra como una herramienta complementaria para realizar respaldos de seguridad accesibles, previniendo la pérdida de recursos o archivos del proyecto.   
