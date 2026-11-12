@@ -1,4 +1,4 @@
-# GLYPTA - Videojuego
+# GLYPTA - VIDEOJUEGO
 
 # Descripción
 
