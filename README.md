@@ -11,6 +11,6 @@ El propósito del proyecto es definir la organización estructural, criterios t�
 
 # Herramientas
 
-Git / GitHub y Unity Version Control (Plastic SCM): Se utilizan principalmente para el control de activos (Assets) y trabajo colaborativo mediante ramas. Su propósito es permitir que distintos miembros del equipo trabajen de forma paralela evitando conflictos al editar escenas o archivos binarios de Unity de manera simultánea.
+Git / GitHub y Unity Version Control (Plastic SCM): Se utilizan principalmente para el control de activos (Assets) y trabajo colaborativo mediante ramas. Su propósito es permitir que distintos miembros del equipo trabajen de forma paralela evitando conflictos al editar escenas o archivos binarios en Unity de manera simultánea.
 
 Google Drive: Se integra como una herramienta complementaria para realizar respaldos de seguridad accesibles, previniendo la pérdida de recursos o archivos del proyecto.   
