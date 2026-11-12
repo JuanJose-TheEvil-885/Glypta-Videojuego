@@ -7,4 +7,4 @@ Su pilar central es la Glypta, una manifestación mágica y vital ligada tanto a
 
 # Propósito
 
-El propósito del proyecto es definir la organización estructural, criterios técnicos y directrices en torno al desarrollo e implementación del videojuego Glypta, previniendo la desorganización en la base de código y desarrollo.
+El propósito del proyecto es definir la organización estructural, criterios técnicos y directrices en torno al desarrollo e implementación del videojuego Glypta, previniendo la desorganización en la base de código y desarrollo. Por otro lado; el repositorio se enfoca en definir de manera directa la arquitectura de software e infraestructura del proyecto.
