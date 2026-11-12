@@ -7,5 +7,5 @@ Su pilar central es la Glypta, una manifestación mágica y vital ligada tanto a
 
 # Propósito
 
-El propósito técnico del proyecto es definir la organización estructural, criterios técnicos y directrices en torno al desarrollo e implementación del videojuego Glypta, previniendo la desorganización en la base de código y desarrollo.
+El propósito del proyecto es definir la organización estructural, criterios técnicos y directrices en torno al desarrollo e implementación del videojuego Glypta, previniendo la desorganización en la base de código y desarrollo.
 A diferencia de la visión, el cual abarca una narrativa creativa, este documento se enfoca en definir de manera directa la arquitectura de software e infraestructura del proyecto. Su objetivo primordial es servir como una guía de referencia clara y comprensible para asegurar una implementación limpia y alineada al alcance.
